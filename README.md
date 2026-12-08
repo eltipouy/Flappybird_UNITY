@@ -35,6 +35,7 @@ Para trabajar con el código:
 Si necesitas descargar la carpeta completa del proyecto de Unity para ejecutarlo y explorar sus escenas, recursos y configuraciones, puedes encontrarlo en itch.io.
 
 **Descargar el proyecto completo en itch.io**
+https://sebasferreira.itch.io/flappybird
 
 ## 🎓 Uso educativo
 
