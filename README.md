@@ -45,4 +45,6 @@ Puedes utilizarlo como referencia para estudiar la organización del código, an
 
 ## 👨‍🏫 Autor
 
+Sebastian Ferreira Martinez
+
 Proyecto desarrollado como material de apoyo para la materia **Unity Aplicada en Videojuegos**, de la carrera de Ingeniería en Videojuegos.
